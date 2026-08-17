@@ -4,6 +4,10 @@ Full-stack developer building web applications, APIs, and software systems with 
 
 I work across the stack — from frontend interfaces and REST APIs to databases, integrations, debugging, and deployment.
 
+I’ve built and shipped **production-oriented SaaS platforms, AI-powered applications, real-time systems, payment integrations, and developer tools**, taking projects from architecture and implementation through deployment and iteration.
+
+**Portfolio:** https://lewis-nyakundi-portfolio-olive.vercel.app/ · **GitHub:** https://github.com/E-Nyakundi
+
 ## What I Build
 
 I focus on solving practical software problems end-to-end:
