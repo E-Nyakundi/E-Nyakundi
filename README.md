@@ -6,7 +6,7 @@ I work across the stack — from frontend interfaces and REST APIs to databases,
 
 I’ve built and shipped **production-oriented SaaS platforms, AI-powered applications, real-time systems, payment integrations, and developer tools**, taking projects from architecture and implementation through deployment and iteration.
 
-**Portfolio:** https://lewis-nyakundi-portfolio-olive.vercel.app/ · **GitHub:** https://github.com/E-Nyakundi
+**Portfolio:** (https://lewis-nyakundi-portfolio.vercel.app/) · **GitHub:** https://github.com/E-Nyakundi
 
 ## What I Build
 
@@ -71,4 +71,4 @@ I'm particularly interested in **AI systems, software architecture, automation, 
 
 ## Links
 
-[Portfolio](https://lewis-nyakundi-portfolio-olive.vercel.app/) · [GitHub](https://github.com/E-Nyakundi)
+[Portfolio](https://lewis-nyakundi-portfolio.vercel.app/) · [GitHub](https://github.com/E-Nyakundi)
